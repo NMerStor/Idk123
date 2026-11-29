@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Chess Assistant</string>
+    <string name="notif_channel">Quét màn hình</string>
+    <string name="notif_title">Chess Assistant đang quét bàn cờ</string>
+    <string name="notif_text">Nhấn Dừng để tắt quét màn hình</string>
+    <string name="notif_overlay_channel">Nút nổi</string>
+    <string name="notif_overlay_text">Nút nổi đang bật</string>
+    <string name="notif_stop">Dừng</string>
+</resources>
